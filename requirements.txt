@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+gunicorn
+python-dotenv
+supabase
+PyMuPDF
+langchain
+langchain-huggingface
+langchain-google-genai
+ragas
+datasets
+pandas
+numpy
+requests
